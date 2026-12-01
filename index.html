@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcos Dias Store | Estilo que te acompanha</title>
+<link rel="icon" href="img/logo-perfil.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400;1,6..96,600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hd"><div class="wrap">
+ <a href="#topo" aria-label="Marcos Dias Store"><img src="img/logo.jpeg" alt="Marcos Dias Store"></a>
+ <button class="menu" id="menu">Menu</button>
+ <nav id="nav"><a href="#colecao">Coleção</a><a href="#carrinho" id="cartLink">Sacola (0)</a><a href="#medidas">Medidas</a><a href="#dicas">Dicas</a><a href="#sobre">Quem somos</a><a href="#contato">Contato</a></nav>
+</div></header>
+
+<div class="hero" id="topo"><div id="slides"></div>
+ <div class="ctl"><div class="wrap"><span id="dots" style="display:flex;gap:10px"></span><button class="go" id="prev" aria-label="Anterior">anterior</button><button class="go" id="next" aria-label="Próximo">próximo</button></div></div></div>
+
+<section id="colecao"><div class="wrap">
+ <h2 class="foil">A coleção</h2><p class="sub">Peças para expressar sua identidade. Frete sempre sob consulta.</p>
+ <p id="statusLoja" class="notice" role="status">Carregando catálogo...</p><div class="lines" id="chips"></div><div class="grid" id="prods"></div>
+</div></section>
+
+<section class="alt" id="carrinho"><div class="wrap"><h2 class="foil">Sua sacola</h2><p class="sub">Frete sempre sob consulta. Nenhum pagamento será solicitado antes da cotação.</p><div id="cartBody"></div></div></section>
+<dialog id="productDialog"><div id="productDetail"></div></dialog>
+<section class="alt" id="medidas"><div class="wrap">
+ <h2 class="foil">Guia de medidas</h2><p class="sub">Compare com uma peça sua que veste bem e escolha o tamanho certo.</p>
+ <div class="lines" id="mchips"></div><div class="med" id="med"></div>
+</div></section>
+
+<section id="dicas"><div class="wrap"><h2 class="foil">Dicas</h2><p class="sub">Para comprar com segurança e cuidar bem das suas peças.</p><div class="dicas" id="dicasl"></div></div></section>
+
+<section class="alt" id="sobre"><div class="wrap sobre">
+ <img src="img/logo-perfil.jpeg" alt="Marca Marcos Dias Store">
+ <div><h2 class="foil" id="sobreT"></h2><p id="sobreP"></p></div>
+</div></section>
+
+<section id="contato"><div class="wrap"><h2 class="foil">Contato</h2><p class="sub" id="end"></p><div class="ct" id="ct"></div></div></section>
+
+<footer><div class="wrap">© <span id="ano"></span> Marcos Dias Store · Estilo que te acompanha</div></footer>
+<a class="btn zap" id="zap" target="_blank" rel="noopener">WhatsApp</a>
+
+<script src="dados.js"></script>
+<script src="carrinho.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
