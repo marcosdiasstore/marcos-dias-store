@@ -1,0 +1,9 @@
+MARCOS DIAS STORE V3 — arquivos públicos para GitHub Pages
+1. Preserve a versão anterior (baixe o repositório como ZIP).
+2. Extraia o novo ZIP. Envie os arquivos HTML, JS, CSS e a pasta img para a raiz do mesmo repositório, substituindo index.html, app.js, dados.js, style.css e sucesso.html. O carrinho.js antigo não é mais usado; pode removê-lo, assim como as duas logos antigas em img, depois de conferir a V3. Não envie o ZIP fechado.
+3. Não altere o painel privado, Google Planilhas, Apps Script nem a chave InfinitePay. Mantenha loja_ativa FALSE até os testes comerciais. A URL pública da API permanece igual.
+4. Atualize o site com Ctrl+F5. Confira início, coleção, detalhe, sacola, finalização em página própria, consulta de pedido, medidas e contato no celular e computador.
+5. Antes de testar a compra, cadastre os tamanhos reais da camiseta no painel. Roupas sem tamanhos cadastrados ficam bloqueadas para adição à sacola nesta versão. O cupom continua validado pelo servidor.
+6. Testes controlados: cotação, confirmação de registro no painel, frete e link de cobrança. Se a solicitação ficar aguardando ou der timeout, verifique a planilha antes de tentar novamente. Não publique comercialmente antes da revisão de segurança, privacidade, regras de entrega e teste de pagamento real.
+A página inicial aparece antes da resposta do catálogo; imagens da vitrine carregam sob demanda. O cache fica na sessão por até 60 segundos; a página de finalização consulta dados novos e a API valida valores. A velocidade dos dados/imagens continua dependente de Apps Script e Drive. A página usa a logo oficial convertida para WebP reduzido, sem redesenho. Contatos são carregados da API.
+Verificação local: sintaxe JavaScript, links locais e catálogo com resposta simulada aprovados. Não foi possível executar o navegador local por ausência do executável Chromium; a aparência e o fluxo completo ainda precisam ser testados no GitHub. O pacote não altera o backend.
